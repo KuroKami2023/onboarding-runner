@@ -1,8 +1,8 @@
-# HireFlow — User Guide (non-technical)
+# Onboarding Runner — User Guide (non-technical)
 
 ## What this is
 
-HireFlow keeps track of everything that has to happen before a new employee's first day — and during their first week. Instead of onboarding living in one person's memory and a chat thread, every hire gets a checklist with owners and due dates, and anything overdue is flagged automatically.
+This tool keeps track of everything that has to happen before a new employee's first day — and during their first week. Instead of onboarding living in one person's memory and a chat thread, every hire gets a checklist with owners and due dates, and anything overdue is flagged automatically.
 
 **Who it's for:** HR staff, team leads, and small-business owners who onboard people regularly.
 
@@ -13,7 +13,7 @@ Open [`../index.html`](../index.html) and you'll see three fictional hires alrea
 ## Adding a new hire
 
 1. Fill in **Full name, Role, Manager, Start date** on the left.
-2. Click **Start onboarding**. HireFlow instantly builds the standard 11-task checklist:
+2. Click **Start onboarding**. It instantly builds the standard 11-task checklist:
    - **Paperwork** — contract & NDA, government IDs (SSS, PhilHealth, Pag-IBIG, TIN), filing
    - **Access & equipment** — email/SSO accounts, laptop, gate pass/ID
    - **Payroll enrollment** — payroll system + bank details, attendance policy

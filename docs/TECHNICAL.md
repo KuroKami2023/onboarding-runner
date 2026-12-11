@@ -1,4 +1,4 @@
-# HireFlow (Onboarding Runner) — Technical Documentation
+# Onboarding Runner — Technical Documentation
 
 ## Purpose
 

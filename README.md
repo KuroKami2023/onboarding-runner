@@ -1,4 +1,4 @@
-# HireFlow — Onboarding Runner
+# Onboarding Runner
 
 New-hire onboarding as a managed checklist: entering a name, role and start date generates 11 owned, dated tasks across paperwork, IT access, payroll enrollment and the first week — with overdue flags and per-hire progress.
 
