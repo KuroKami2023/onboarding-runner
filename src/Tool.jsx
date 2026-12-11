@@ -151,7 +151,7 @@ export default function Tool() {
           <span className="grid size-9 place-items-center rounded-lg bg-brand text-white" aria-hidden="true"><Users className="size-5" /></span>
           Onboarding Runner
         </span>
-        <span className="text-[13px] font-bold text-muted">Live demo · Saved in your browser</span>
+        <span className="app-tag text-[13px] font-bold text-muted">Live demo · Saved in your browser</span>
       </header>
 
       <main className="mx-auto w-full max-w-[1220px] px-[var(--gutter)] pb-16">
