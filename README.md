@@ -2,7 +2,7 @@
 
 New-hire onboarding as a managed checklist: entering a name, role and start date generates 11 owned, dated tasks across paperwork, IT access, payroll enrollment and the first week — with overdue flags and per-hire progress.
 
-- **Landing page:** [`landing.html`](landing.html)
+- **Landing page:** [`dist/index.html`](dist/index.html)
 - **App:** [`index.html`](index.html)
 - **Non-technical user guide:** [`docs/USER-GUIDE.md`](docs/USER-GUIDE.md)
 - **Technical documentation:** [`docs/TECHNICAL.md`](docs/TECHNICAL.md)
